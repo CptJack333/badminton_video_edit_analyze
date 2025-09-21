@@ -1,0 +1,29 @@
+# 骨架提取
+skeleton_extract_fps: 15
+skeleton_storage: skeletons.out
+2dskeleton_storage: 2dskeletons.out
+skeleton_extract_num_worker: 24
+
+# 姿态分析
+analyze_pose_num_worker: 8
+pose_keypoint_storage: keypoints.out
+hold_points: hold.txt
+stand_points: stand.txt
+
+# 羽毛球检测
+shuttle_detect_interval: 0.1 # 单位秒
+
+# 剪辑视频
+clips_result_storage: clips.out
+clip_stats: clip_stats.txt
+
+# 生成视频
+generate_splited_clips: true
+generate_merged_video: false
+
+# 检验正确性
+gen_cut_keep_videos: false
+
+#release_version: 1.2.3
+
+server_url: https://hhh-pidjzjuufq.cn-hangzhou.fcapp.run/analyze
