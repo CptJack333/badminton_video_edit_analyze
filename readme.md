@@ -72,3 +72,8 @@ config.yml项目运行的配置参数
 进一步完善算法，提升性能，支持双打
 开发手机端，可能先从安卓或iOS开始
 
+# 开发部署
+
+## 测试视频
+通过网盘分享的文件：羽毛球视频
+链接: https://pan.baidu.com/s/1epx8tbvLUxRW7KCl1KfXIw?pwd=r3br 提取码: r3br
